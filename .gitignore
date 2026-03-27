@@ -1,0 +1,14 @@
+
+dep/
+out/
+test/build
+cmake-build-debug/
+cmake-build-win-debug/
+cmake-build-linux-debug/
+build/
+*.o
+*.elf
+*.so
+*.exe
+*.dll
+*.out
